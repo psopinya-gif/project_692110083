@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - Student Directory</title>
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="home.html">
+      <span class="logo" aria-hidden="true"></span>
+      <span>Student Directory</span>
+    </a>
+    <nav class="nav">
+      <ul>
+        <li><a href="home.html">Home</a></li>
+        <li><a class="active" href="register.html">Register</a></li>
+        <li><a href="students.html">Students</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page">
+    <h1 class="center">Register a student</h1>
+    <p class="lead center">Add a new student to the directory.</p>
+
+    <form class="card" action="students.html" method="get">
+      <div class="form-grid">
+        <div class="field">
+          <label for="first_name">First name</label>
+          <input type="text" id="first_name" name="first_name" required>
+        </div>
+
+        <div class="field">
+          <label for="last_name">Last name</label>
+          <input type="text" id="last_name" name="last_name" required>
+        </div>
+
+        <div class="field span-2">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+
+        <div class="field">
+          <label for="student_id">Student ID</label>
+          <input
+            type="text"
+            id="student_id"
+            name="student_id"
+            inputmode="numeric"
+            pattern="[0-9]{7}"
+            placeholder="6601001"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label for="major">Major</label>
+          <select id="major" name="major" required>
+            <option value="">Choose a major</option>
+            <option value="CS">CS</option>
+            <option value="IS">IS</option>
+            <option value="BA">BA</option>
+          </select>
+        </div>
+
+        <div class="field span-2">
+          <span class="field-title">Year</span>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="year" value="1" required> 1</label>
+            <label class="choice"><input type="radio" name="year" value="2"> 2</label>
+            <label class="choice"><input type="radio" name="year" value="3"> 3</label>
+            <label class="choice"><input type="radio" name="year" value="4"> 4</label>
+          </div>
+        </div>
+
+        <div class="field span-2">
+          <span class="field-title">Interests</span>
+          <div class="choices">
+            <label class="choice"><input type="checkbox" name="interests" value="coding"> Coding</label>
+            <label class="choice"><input type="checkbox" name="interests" value="design"> Design</label>
+            <label class="choice"><input type="checkbox" name="interests" value="data"> Data</label>
+          </div>
+        </div>
+
+        <div class="field span-2">
+          <label for="note">Note</label>
+          <textarea id="note" name="note"></textarea>
+        </div>
+
+        <div class="field span-2">
+          <label class="choice">
+            <input type="checkbox" name="confirm" required>
+            I confirm the information is correct
+          </label>
+        </div>
+      </div>
+
+      <button class="btn btn-block" type="submit">Submit</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Student Directory &middot; Web Development with Flask</p>
+  </footer>
+</body>
+</html>
