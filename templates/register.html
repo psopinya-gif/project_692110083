@@ -8,15 +8,15 @@
 </head>
 <body>
   <header>
-    <a class="brand" href="home.html">
+    <a class="brand" href="{{ url_for('home') }}">
       <span class="logo" aria-hidden="true"></span>
       <span>Student Directory</span>
     </a>
     <nav class="nav">
       <ul>
-        <li><a href="home.html">Home</a></li>
-        <li><a class="active" href="register.html">Register</a></li>
-        <li><a href="students.html">Students</a></li>
+        <li><a href="{{ url_for('home') }}">Home</a></li>
+        <li><a class="active" href="{{ url_for('register') }}">Register</a></li>
+        <li><a href="{{ url_for('students') }}">Students</a></li>
       </ul>
     </nav>
   </header>
@@ -25,7 +25,7 @@
     <h1 class="center">Register a student</h1>
     <p class="lead center">Add a new student to the directory.</p>
 
-    <form class="card" action="students.html" method="get">
+    <form class="card" action="{{ url_for('welcome') }}" method="post">
       <div class="form-grid">
         <div class="field">
           <label for="first_name">First name</label>
